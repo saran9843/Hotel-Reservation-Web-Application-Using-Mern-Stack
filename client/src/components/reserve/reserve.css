@@ -1,0 +1,162 @@
+/* Background overlay */
+.reserve {
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6); /* Darker overlay for better contrast */
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(5px); /* Subtle blur effect */
+}
+
+/* Modal container */
+.rContainer {
+  background-color: white;
+  padding: 25px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Close button */
+.rClose {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 22px;
+  color: #333;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.rClose:hover {
+  color: red;
+}
+
+/* Room selection wrapper */
+.rItem {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.rItem:last-child {
+  border-bottom: none;
+}
+
+/* Room info */
+.rItemInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.rTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+}
+
+.rDesc {
+  font-size: 14px;
+  color: #555;
+}
+
+.rMax {
+  font-size: 12px;
+  color: #777;
+}
+
+.rPrice {
+  font-size: 16px;
+  font-weight: bold;
+  color: #0071c2;
+}
+
+/* Room selection checkboxes */
+.rSelectRooms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.room {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+}
+
+.room label {
+  font-size: 14px;
+  color: #444;
+}
+
+.room input {
+  cursor: pointer;
+}
+
+/* Reserve button */
+.rButton {
+  border: none;
+  padding: 12px 20px;
+  background-color: #0071c2;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  width: 100%;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.rButton:hover {
+  background-color: #005fa3;
+}
+
+/* Animation for modal */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .rContainer {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .rTitle {
+    font-size: 16px;
+  }
+
+  .rDesc {
+    font-size: 12px;
+  }
+
+  .rPrice {
+    font-size: 14px;
+  }
+
+  .rButton {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

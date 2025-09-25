@@ -1,0 +1,152 @@
+/* .fp {
+  width: 100%;
+  max-width: 1024px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.fpItem{
+  flex: 1;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.fpImg{
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.fpName{
+  color: #333;
+  font-weight: bold;
+}
+
+.fpCity{
+  font-weight: 300;
+}
+
+.fpPrice{
+  font-weight: 500;
+}
+
+.fpRating>button{
+  background-color: #003580;
+  color: white;
+  border: none;
+  padding: 3px;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.fpRating>span{
+  font-size: 14px;
+} */
+.fp {
+  width: 100%;
+  max-width: 1200px; /* Increased max-width for larger displays */
+  display: flex;
+  flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+  justify-content: space-between;
+  gap: 20px;
+  margin: 20px auto; /* Add margin to center the component */
+  padding: 10px; /* Add padding for spacing */
+  background-color: #f8f8f8; /* Light background for a cleaner look */
+  border-radius: 10px; /* Add rounded corners for the container */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.fpItem {
+  flex: 1;
+  min-width: 250px; /* Prevent items from becoming too small */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px; /* Space between elements inside the item */
+  background-color: white; /* White background for the item */
+  border-radius: 10px; /* Rounded corners for items */
+  overflow: hidden; /* Ensure content fits inside the item */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for each card */
+  transition: transform 0.3s, box-shadow 0.3s; /* Smooth hover effects */
+  cursor: pointer; /* Pointer cursor for interactivity */
+}
+
+.fpItem:hover {
+  transform: translateY(-5px); /* Slight lift effect on hover */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+.fpImg {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-top-left-radius: 10px; /* Match item’s rounded corners */
+  border-top-right-radius: 10px;
+  transition: transform 0.3s; /* Smooth zoom effect */
+}
+
+.fpItem:hover .fpImg {
+  transform: scale(1.05); /* Slight zoom-in effect on hover */
+}
+
+.fpName {
+  color: #333;
+  font-weight: bold;
+  font-size: 18px; /* Increase font size for better readability */
+  margin-top: 10px; /* Add margin for spacing */
+}
+
+.fpCity {
+  font-weight: 300;
+  font-size: 14px; /* Adjust font size */
+  color: #777; /* Subtle color for less emphasis */
+}
+
+.fpPrice {
+  font-weight: 500;
+  font-size: 16px; /* Increase font size */
+  color: #0071c2; /* Add a hint of color for emphasis */
+}
+
+.fpRating {
+  display: flex;
+  align-items: center; /* Align button and text vertically */
+  gap: 5px; /* Space between button and span */
+}
+
+.fpRating > button {
+  background-color: #003580;
+  color: white;
+  border: none;
+  padding: 5px 10px; /* Increase padding for better click target */
+  font-size: 14px; /* Slightly increase font size */
+  margin-right: 5px;
+  font-weight: bold;
+  border-radius: 5px; /* Rounded corners for the button */
+  cursor: pointer;
+  transition: background-color 0.3s; /* Smooth hover effect */
+}
+
+.fpRating > button:hover {
+  background-color: #002550; /* Darker shade on hover */
+}
+
+.fpRating > span {
+  font-size: 14px;
+  color: #333; /* Darker color for better readability */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .fp {
+    flex-direction: column; /* Stack items vertically */
+    gap: 15px; /* Reduce gap for smaller screens */
+  }
+
+  .fpItem {
+    min-width: unset; /* Allow items to use full width */
+    width: 100%; /* Make items take full width */
+  }
+}

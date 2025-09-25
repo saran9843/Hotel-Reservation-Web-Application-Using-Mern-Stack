@@ -1,0 +1,126 @@
+/* .featured{
+  width: 100%;
+  max-width: 1024px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  z-index: 1;
+}
+
+.featuredItem{
+  position: relative;
+  color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 250px;
+  flex:1
+}
+
+.featuredImg{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.featuredTitles{
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+} */
+
+.featured {
+  width: 100%;
+  max-width: 1200px; /* Increased max width for larger screens */
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  z-index: 1;
+  margin: 20px auto; /* Center the container and add vertical spacing */
+  padding: 10px; /* Add padding for better spacing */
+}
+
+.featuredItem {
+  position: relative;
+  color: white;
+  border-radius: 15px; /* More rounded corners for better aesthetics */
+  overflow: hidden;
+  height: 300px; /* Increased height for more visual impact */
+  flex: 1;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add subtle shadow for depth */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover animation */
+  cursor: pointer; /* Pointer cursor for interactivity */
+}
+
+.featuredItem:hover {
+  transform: translateY(-5px); /* Slight lift effect on hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+.featuredImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensure images are properly scaled */
+  transition: transform 0.3s ease; /* Smooth zoom effect */
+}
+
+.featuredItem:hover .featuredImg {
+  transform: scale(1.1); /* Zoom-in effect on hover */
+}
+
+.featuredTitles {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6); /* Add shadow to text for readability */
+  z-index: 2; /* Ensure titles are above the image */
+}
+
+.featuredTitles h1 {
+  font-size: 24px; /* Larger font size for titles */
+  font-weight: bold; /* Emphasize the title */
+  margin-bottom: 5px; /* Add spacing between title and subtitle */
+}
+
+.featuredTitles h2 {
+  font-size: 16px; /* Subtle font size for subtitle */
+  font-weight: 500;
+  color: #f8f8f8; /* Slightly lighter color for subtitle */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .featured {
+    flex-direction: column; /* Stack items vertically */
+    gap: 15px; /* Reduce gap for smaller screens */
+  }
+
+  .featuredItem {
+    height: 250px; /* Reduce height for smaller screens */
+  }
+
+  .featuredTitles h1 {
+    font-size: 20px; /* Adjust title size for smaller screens */
+  }
+
+  .featuredTitles h2 {
+    font-size: 14px; /* Adjust subtitle size for smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .featured {
+    gap: 10px; /* Reduce gap further for very small screens */
+  }
+
+  .featuredItem {
+    height: 200px; /* Further reduce height for smaller devices */
+  }
+
+  .featuredTitles h1 {
+    font-size: 18px; /* Adjust font size for titles */
+  }
+
+  .featuredTitles h2 {
+    font-size: 12px; /* Adjust font size for subtitles */
+  }
+}

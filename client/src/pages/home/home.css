@@ -1,0 +1,60 @@
+/* .homeContainer{
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.homeTitle{
+  width: 1024px;
+  font-size: 20px;
+} */
+
+.homeContainer {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px; /* Increased gap for better spacing */
+  padding: 20px; /* Added padding for spacing on smaller screens */
+  background-color: #f8f8f8; /* Light background color for better contrast */
+  border-radius: 10px; /* Rounded corners for the container */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.homeTitle {
+  width: 100%; /* Allow the title to adapt to the container */
+  max-width: 1024px; /* Limit the width on larger screens */
+  font-size: 24px; /* Increase font size for better readability */
+  font-weight: bold; /* Make the title bold for better emphasis */
+  color: #333; /* Darker color for better visibility */
+  text-align: center; /* Center align the text for a cleaner look */
+  margin-bottom: 10px; /* Added margin for spacing below the title */
+  border-bottom: 2px solid #0071c2; /* Underline effect */
+  padding-bottom: 10px; /* Spacing below the text */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .homeContainer {
+    gap: 20px; /* Reduce the gap for smaller screens */
+    padding: 15px; /* Adjust padding for smaller devices */
+  }
+
+  .homeTitle {
+    font-size: 20px; /* Reduce font size for smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .homeContainer {
+    gap: 15px; /* Further reduce gap for very small screens */
+    padding: 10px; /* Adjust padding for very small devices */
+  }
+
+  .homeTitle {
+    font-size: 18px; /* Adjust font size for smaller devices */
+    width: 90%; /* Let the title adapt better to small screens */
+  }
+}
